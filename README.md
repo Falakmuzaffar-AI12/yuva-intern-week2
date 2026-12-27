@@ -1,40 +1,53 @@
-Week 2 – Python Basics
+Yuva Intern – Week 2: Python Basics
 
 Student: Falak Muzaffar
 
 Overview
 
-This repository contains the practical assignments completed as part of Week 2 of Python Basics. The tasks focus on understanding loops, lists, conditional statements and the random module through simple Python programs.
+This repository contains the Python programming assignments completed during Week 2 of the Yuva Intern programme. The tasks focus on loops, lists, conditional statements and the random module through three practical Python programs.
 
-Topics Covered
+Repository Contents
 
-- For Loops
-- While Loops
-- Lists and List Operations
-- Conditional Statements
-- Random Module
-- Basic Problem Solving
+Q1 – Multiplication Table (Q1.py)
 
-Programs
+A Python program that accepts a number from the user and prints its multiplication table from 1 to 10 using a "for" loop.
 
-1. Multiplication Table
+Output Screenshot:
 
-A Python program that accepts a number from the user and prints its multiplication table using a "for" loop.
+"Q1 Output" (Q1-output.jpg)
 
-2. Student Marks Analysis
+Q2 – Student Marks Analysis (Q2.py)
 
-A program that stores the names and marks of 10 students in lists and calculates:
+A Python program that stores the names and marks of 10 students in lists and calculates:
 
-- Topper
-- Lowest scorer
-- Class average
-- Number of students scoring above average
+- The topper of the class.
+- The lowest scorer.
+- The class average.
+- The number of students scoring above average.
 
-3. Number Guessing Game
+Output Screenshot:
 
-A number guessing game using Python's "while" loop and "random" module. It provides hints such as "Too high" and "Too low" and counts the number of attempts.
+"Q2 Output" (Q2-output.jpg)
 
-Tools Used
+Q3 – Number Guessing Game (Q3.py)
+
+A number guessing game developed using Python's "while" loop and "random" module. The program generates a random number and allows the player to guess it. It provides hints such as "Too high" or "Too low" and counts the total number of attempts.
+
+Output Screenshot:
+
+"Q3 Output" (Q3-output.jpg)
+
+Files Included
+
+File| Description
+Q1.py| Multiplication table program
+Q1-output.jpg| Output screenshot of Q1
+Q2.py| Student marks analysis program
+Q2-output.jpg| Output screenshot of Q2
+Q3.py| Number guessing game
+Q3-output.jpg| Output screenshot of Q3
+
+Tools and Technologies Used
 
 - Python
 - Google Colab
@@ -42,9 +55,10 @@ Tools Used
 
 Learning Outcomes
 
-Through these exercises, I gained practical experience with loops, lists, random number generation and data analysis using Python. I also improved my understanding of conditional logic and basic problem-solving.
+Through these assignments, I gained practical experience in using "for" and "while" loops, working with lists, importing Python modules and implementing conditional logic. These exercises also helped improve my programming and problem-solving skills.
 
 ---
 
-Week 2 – Python Basics
-Completed by Falak Muzaffar
+Programme: Yuva Intern
+Assignment: Week 2 – Python Basics
+Submitted by: Falak Muzaffar
